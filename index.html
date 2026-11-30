@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website pembelajaran Matematika Diskrit tentang Himpunan oleh Kelompok 3.">
+  <title>Himpunan | Kelompok 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Kelompok 3 - Beranda">
+      <span class="brand-mark">K3</span>
+      <span>Kelompok<span class="brand-accent"> 3</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link active" href="#beranda">Beranda</a>
+      <a class="nav-link" href="#materi">Materi</a>
+      <a class="nav-link" href="#diagram">Diagram Venn</a>
+      <a class="nav-link" href="#latihan">Latihan</a>
+      <a class="nav-link" href="#kelompok">Kelompok Kami</a>
+    </nav>
+    <a class="header-cta" href="#materi">Mulai belajar <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="beranda">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> MATEMATIKA DISKRIT · MATERI PEMBELAJARAN</div>
+        <h1>Memahami konsep<br><span>Himpunan.</span></h1>
+        <p class="hero-description">Kenali pengertian, jenis, representasi, hingga operasi pada himpunan melalui rangkuman materi yang ringkas dan mudah dipelajari.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#materi">Jelajahi materi <span>→</span></a>
+          <a class="button button-ghost" href="#kelompok">Kenali kelompok kami</a>
+        </div>
+        <div class="hero-meta">
+          <div class="avatar-stack"><span>A</span><span>Z</span><span>F</span></div>
+          <div><strong>Kelompok 3</strong><small>Azalia · Zholla · Muhamad Fahry</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi himpunan">
+        <div class="art-glow"></div>
+        <div class="art-label label-universal">SEMESTA (S)</div>
+        <div class="venn-card">
+          <div class="venn-circle circle-a"><b>A</b><span>1</span><span>3</span><span>5</span></div>
+          <div class="venn-circle circle-b"><b>B</b><span>4</span><span>5</span><span>6</span></div>
+          <div class="venn-center">A ∩ B</div>
+        </div>
+        <div class="floating-note note-one"><strong>∪</strong><span>Gabungan</span></div>
+        <div class="floating-note note-two"><strong>∩</strong><span>Irisan</span></div>
+        <div class="art-caption">Kumpulan objek dengan<br>karakteristik yang jelas.</div>
+      </div>
+      <div class="hero-bottom"><span>01 / PENGANTAR HIMPUNAN</span><span>SCROLL UNTUK MENJELAJAHI ↓</span></div>
+    </section>
+
+    <section class="intro-band">
+      <div class="section-wrap intro-grid">
+        <div><span class="section-kicker">DASAR PEMBELAJARAN</span><h2>Apa itu himpunan?</h2></div>
+        <p>Himpunan (set) adalah kumpulan atau sekelompok benda yang didefinisikan dengan jelas. Anggota di dalam himpunan disebut elemen, anggota, atau unsur.</p>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="materi">
+      <div class="section-heading">
+        <div><span class="section-kicker">RANGKUMAN MATERI</span><h2>Jelajahi setiap konsep.</h2></div>
+        <p>Materi disusun mengikuti urutan presentasi Kelompok 3.</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card topic-featured">
+          <div class="topic-top"><span class="topic-number">01</span><span class="topic-icon">◎</span></div>
+          <h3>Pengantar Himpunan</h3>
+          <p>Memahami himpunan dan cara mengenali kumpulan yang memiliki definisi jelas.</p>
+          <button class="text-button" data-open="pengantar">Pelajari konsep <span>→</span></button>
+        </article>
+        <article class="topic-card">
+          <div class="topic-top"><span class="topic-number">02</span><span class="topic-icon">⌘</span></div>
+          <h3>Representasi Himpunan</h3>
+          <p>Empat cara menyajikan himpunan melalui anggota, deskripsi, dan notasi.</p>
+          <button class="text-button" data-open="representasi">Pelajari konsep <span>→</span></button>
+        </article>
+        <article class="topic-card">
+          <div class="topic-top"><span class="topic-number">03</span><span class="topic-icon">#</span></div>
+          <h3>Kardinalitas Himpunan</h3>
+          <p>Menentukan banyaknya anggota berbeda di dalam suatu himpunan.</p>
+          <button class="text-button" data-open="kardinalitas">Pelajari konsep <span>→</span></button>
+        </article>
+        <article class="topic-card">
+          <div class="topic-top"><span class="topic-number">04</span><span class="topic-icon">◫</span></div>
+          <h3>Jenis-Jenis Himpunan</h3>
+          <p>Mengenal himpunan kosong, terbatas, tak terbatas, semesta, dan bagian.</p>
+          <button class="text-button" data-open="jenis">Pelajari konsep <span>→</span></button>
+        </article>
+        <article class="topic-card">
+          <div class="topic-top"><span class="topic-number">05</span><span class="topic-icon">⊕</span></div>
+          <h3>Operasi pada Himpunan</h3>
+          <p>Memahami gabungan, irisan, selisih, dan komplementasi.</p>
+          <button class="text-button" data-open="operasi">Pelajari konsep <span>→</span></button>
+        </article>
+        <article class="topic-card">
+          <div class="topic-top"><span class="topic-number">06</span><span class="topic-icon">P</span></div>
+          <h3>Himpunan Kuasa</h3>
+          <p>Mengumpulkan seluruh himpunan bagian dari suatu himpunan.</p>
+          <button class="text-button" data-open="kuasa">Pelajari konsep <span>→</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="detail-section" id="detailMateri">
+      <div class="section-wrap detail-layout">
+        <div class="detail-aside"><span class="section-kicker">CATATAN BELAJAR</span><h2 id="detailTitle">Pengantar Himpunan</h2><p id="detailLead">Dasar untuk memahami materi himpunan.</p><span class="detail-index" id="detailIndex">TOPIK 01 / 06</span></div>
+        <div class="detail-content" id="detailContent" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="content-section venn-section section-wrap" id="diagram">
+      <div class="section-heading">
+        <div><span class="section-kicker">REPRESENTASI GRAFIS</span><h2>Melihat himpunan<br>melalui Diagram Venn.</h2></div>
+        <p>Diagram Venn menyajikan hubungan antarhimpunan dalam bentuk gambar.</p>
+      </div>
+      <div class="venn-example">
+        <div class="venn-visual">
+          <div class="universal-label">S</div>
+          <div class="venn-set set-a"><span class="set-name">A</span><span class="venn-item item-a1">3</span><span class="venn-item item-a2">7</span><span class="venn-item item-a3">10</span></div>
+          <div class="venn-set set-b"><span class="set-name">B</span><span class="venn-item item-b1">2</span><span class="venn-item item-b2">4</span><span class="venn-item item-b3">8</span></div>
+          <span class="venn-item overlap item-o1">1</span><span class="venn-item overlap item-o2">5</span>
+          <span class="venn-item outside item-out1">6</span><span class="venn-item outside item-out2">9</span>
+        </div>
+        <div class="venn-explanation">
+          <span class="section-kicker">CONTOH PADA PRESENTASI</span>
+          <h3>Himpunan A dan B</h3>
+          <div class="set-equation"><span>S</span> = {1, 2, 3, ..., 10}</div>
+          <div class="set-equation"><span>A</span> = {1, 3, 5, 7, 10}</div>
+          <div class="set-equation"><span>B</span> = {1, 2, 4, 5, 8}</div>
+          <div class="legend-row"><i class="legend-dot dot-a"></i> Anggota A saja: 3, 7, 10</div>
+          <div class="legend-row"><i class="legend-dot dot-b"></i> Anggota B saja: 2, 4, 8</div>
+          <div class="legend-row"><i class="legend-dot dot-overlap"></i> Irisan A dan B: 1, 5</div>
+          <div class="legend-row"><i class="legend-dot dot-out"></i> Di luar A dan B: 6, 9</div>
+          <p class="venn-note">Angka 1 dan 5 berada pada bagian irisan karena menjadi anggota A sekaligus B. Angka 6 dan 9 berada di luar kedua lingkaran, tetapi masih termasuk semesta S.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="practice-section" id="latihan">
+      <div class="section-wrap practice-layout">
+        <div class="practice-intro"><span class="section-kicker">UJI PEMAHAMAN</span><h2>Sudah memahami<br>materinya?</h2><p>Coba jawab pertanyaan singkat berikut untuk menguji pemahamanmu tentang himpunan.</p><div class="practice-decoration">?</div></div>
+        <div class="quiz-card">
+          <div class="quiz-top"><span>LATIHAN SINGKAT</span><span id="questionCount">PERTANYAAN 1 / 5</span></div>
+          <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+          <div id="quizArea">
+            <h3 id="questionText"></h3>
+            <div class="answer-list" id="answerList"></div>
+            <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+            <button class="button button-primary quiz-next" id="nextQuestion" disabled>Jawaban berikutnya <span>→</span></button>
+          </div>
+          <div class="quiz-result hidden" id="quizResult"><div class="result-icon">✓</div><h3>Latihan selesai!</h3><p id="resultText"></p><button class="button button-primary" id="restartQuiz">Ulangi latihan ↻</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section team-section section-wrap" id="kelompok">
+      <div class="section-heading">
+        <div><span class="section-kicker">DI BALIK MATERI</span><h2>Kenali Kelompok 3.</h2></div>
+        <p>Materi Matematika Diskrit tentang Himpunan disusun dan dipresentasikan oleh:</p>
+      </div>
+      <div class="team-grid">
+        <article class="member-card"><div class="member-avatar avatar-one">A</div><span class="member-role">ANGGOTA KELOMPOK</span><h3>Azalia</h3><p>Kelompok 3 · Matematika Diskrit</p></article>
+        <article class="member-card"><div class="member-avatar avatar-two">Z</div><span class="member-role">ANGGOTA KELOMPOK</span><h3>Zholla Zezky Arestya</h3><p>Kelompok 3 · Matematika Diskrit</p></article>
+        <article class="member-card"><div class="member-avatar avatar-three">F</div><span class="member-role">ANGGOTA KELOMPOK</span><h3>Muhamad Fahry Husyaini</h3><p>Kelompok 3 · Matematika Diskrit</p></article>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="section-wrap closing-inner"><span class="closing-mark">K3</span><span class="section-kicker">MATEMATIKA DISKRIT</span><h2>Terima kasih telah<br>belajar bersama kami.</h2><p>Semoga rangkuman materi Himpunan ini bermanfaat.</p><a href="#beranda" class="button button-light">Kembali ke atas ↑</a></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="section-wrap footer-inner"><a class="brand footer-brand" href="#beranda"><span class="brand-mark">K3</span><span>Kelompok<span class="brand-accent"> 3</span></span></a><span>Website Tugas Kelompok 3 · Matematika Diskrit</span><span>© <span id="year"></span></span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
